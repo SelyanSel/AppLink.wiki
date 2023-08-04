@@ -51,4 +51,4 @@ You can access it with others computers, phones, anything from your local IP. (s
 
 ## 🤔 What next?
 
-* [Endpoints]()
+* [Endpoints](https://github.com/SelyanSel/AppLink/wiki/Endpoints)

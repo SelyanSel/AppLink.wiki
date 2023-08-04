@@ -2,7 +2,8 @@
 
 ***
 This will list every AppLink endpoint.
-[References](https://github.com/SelyanSel/AppLink/blob/main/.applink/server/main.js)
+[References](https://github.com/SelyanSel/AppLink/blob/main/.applink/server/main.js)<br><br>
+_LIST NOT FINISHED! FOR FULL ENDPOINTS, CHECK OUT THE CODE [HERE](https://github.com/SelyanSel/AppLink/blob/main/.applink/server/main.js)_
 ***
 
 * /api/stopServer [View in source](https://github.com/SelyanSel/AppLink/blob/df616ada84d74b021339af4eae3c38a624dddb59/.applink/server/main.js#L222-L233)<br>

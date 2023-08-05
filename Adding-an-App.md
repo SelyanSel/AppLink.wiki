@@ -2,6 +2,8 @@
 
 This will guide you through the initial setup of a new app for AppLink, with a custom URL and path.
 
+There are two methods to do this:
+
 ## 1️⃣ First method
 
 The first method is fairly simple.
@@ -29,6 +31,8 @@ The first method is fairly simple.
 * Press "Upload" and wait a bit. The app should now be posted to the AppLink server! To access it, just change the name parameter in the url to the name you chose.
 
 ## 2️⃣ Second method (manual)
+
+_This method is not recommended as you need to have a basic knowledge in JSON in order to do this._
 
 * Open the Applink folder and navigate to those folders: .applink then server then apps
 * Open in a text editor the appsRegistery.json file. You can use a [JSON beautifier](https://jsonformatter.org/) to view it best.
